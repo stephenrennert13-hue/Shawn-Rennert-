@@ -1,2 +1,1 @@
-# Shawn-Rennert-
-Queer and Nasty
+# Shawn-Rennert
